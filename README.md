@@ -37,7 +37,7 @@ When you connect, sign in with your Logistify login and choose your company. Tic
 
 ## What it connects to and sends
 
-The plugin contains written instructions and one web page template. It runs no programs on your computer and contains no passwords or keys. It connects to one service, `https://mcp.logistify.ai/quickbooks-desktop/mcp`, which is run by Logistify. What Claude reads from QuickBooks through that service is sent to Anthropic so that Claude can answer you. A report page that Claude makes for you holds the figures from that report, so share it with care.
+The plugin contains only written instructions and an icon. It runs no programs on your computer and contains no passwords or keys. It connects to one service, `https://mcp.logistify.ai/quickbooks-desktop/mcp`, which is run by Logistify. What Claude reads from QuickBooks through that service is sent to Anthropic so that Claude can answer you. A report page that Claude makes for you holds the figures from that report, so share it with care.
 
 To stop access, remove the plugin in Claude, or disconnect the assistant in Logistify under Settings.
 

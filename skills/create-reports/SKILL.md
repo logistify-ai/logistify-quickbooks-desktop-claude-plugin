@@ -75,7 +75,7 @@ Start with a one-sentence answer to the question. Then show the report:
 
 If the report has more than about 40 rows, show the subtotals and totals, say how many rows you left out, and offer the detail.
 
-**A page or chart.** When the person asks for a page, a chart, a file, or something to share, and you can create one, build it from [assets/report.html](assets/report.html). Read [references/report-page.md](references/report-page.md) first. The page is a snapshot: tell the person it shows today's figures and does not update itself. With a page, give only the one-sentence answer and what stands out in chat, not the whole table again. If you cannot create a page, show the table here and say so.
+**A page or chart.** When the person asks for a page, a chart, a file, or something to share, and you can create one, read [references/report-page.md](references/report-page.md) first and follow it. The page is a snapshot: tell the person it shows today's figures and does not update itself. With a page, give only the one-sentence answer and what stands out in chat, not the whole table again. If you cannot create a page, show the table here and say so.
 
 ## 5. Offer one follow-up
 
