@@ -43,6 +43,8 @@ To stop access, remove the plugin in Claude, or disconnect the assistant in Logi
 
 Read the [privacy policy](https://logistify.ai/privacy/) and [terms](https://logistify.ai/terms/), or [get support](https://logistify.ai/support/).
 
-## Credits
+## License and credits
+
+This plugin is available under the [Apache License 2.0](LICENSE). Using it needs a Logistify account, which is a separate paid service.
 
 The approach was adapted from Intuit's open-source plugin for QuickBooks Online. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). QuickBooks is a trademark of Intuit Inc. Logistify AI is an independent company and is not affiliated with or endorsed by Intuit or Anthropic.

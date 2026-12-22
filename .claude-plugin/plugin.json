@@ -5,5 +5,6 @@
   "description": "Work in QuickBooks Desktop by asking: run reports, chase overdue invoices, pay bills, match bank statements, and review the month.",
   "author": { "name": "Logistify AI", "url": "https://logistify.ai" },
   "homepage": "https://logistify.ai",
+  "license": "Apache-2.0",
   "keywords": ["quickbooks desktop", "accounting", "bookkeeping", "reports", "invoices", "bills", "month end", "inventory", "logistify"]
 }
