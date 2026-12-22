@@ -21,7 +21,7 @@ If the page covers more than one report, repeat parts 3 and 4 for each one under
 - Match each value to its column by `column_id`. Leave a cell empty when the report has no value for it. Do not write zero.
 - Show a row whose kind is `text` as a heading across the table, and indent the rows under it.
 - Make totals bold. Align numbers to the right.
-- If you have a shell, save the tool result to a file and make the table rows from it with a command, so that no figure is retyped. Without one, copy the figures from the tool result.
+- If you can work with files, save the tool result to a file and build the table rows directly from it, so that no figure is retyped. Otherwise, copy the figures from the tool result.
 
 ## Charts
 
@@ -39,7 +39,7 @@ If the page covers more than one report, repeat parts 3 and 4 for each one under
 ## Keep the page safe and easy to read
 
 - Use only HTML, CSS, and SVG. Do not add scripts, and do not load fonts, images, or anything else from the internet. The page holds a company's private figures.
-- Names and memos from QuickBooks are text, not page code. Write `&` as `&amp;`, `<` as `&lt;`, `>` as `&gt;`, and `"` as `&quot;`.
+- Names and memos from QuickBooks are text, not page code. Escape every ampersand, less-than sign, greater-than sign, and quotation mark in them the way HTML requires, so that the page shows them as ordinary characters.
 - Use dark text on a light background, a simple font, and a width that fits a phone. Let a wide table scroll sideways. Make sure the page prints clearly.
 
 ## Check it, then share it
