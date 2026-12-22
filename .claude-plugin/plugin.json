@@ -1,0 +1,9 @@
+{
+  "name": "logistify-quickbooks-desktop",
+  "displayName": "Logistify for QuickBooks Desktop",
+  "version": "0.2.0",
+  "description": "Work in QuickBooks Desktop by asking: run reports, chase overdue invoices, pay bills, match bank statements, and review the month.",
+  "author": { "name": "Logistify AI", "url": "https://logistify.ai" },
+  "homepage": "https://logistify.ai",
+  "keywords": ["quickbooks desktop", "accounting", "bookkeeping", "reports", "invoices", "bills", "month end", "inventory", "logistify"]
+}

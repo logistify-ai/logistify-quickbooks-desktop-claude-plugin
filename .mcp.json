@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "logistify-quickbooks-desktop": {
+      "type": "http",
+      "url": "https://mcp.logistify.ai/quickbooks-desktop/mcp"
+    }
+  }
+}
